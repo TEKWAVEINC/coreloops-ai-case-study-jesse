@@ -1,0 +1,13 @@
+{
+  "feature_columns": [
+    "lag_net_1",
+    "lag_orders_1",
+    "lag_items_1",
+    "roll_net_3",
+    "roll_net_7",
+    "days_since_prev"
+  ],
+  "baseline_mean": 131.49160574074074,
+  "cutoff_date": "2024-10-03",
+  "val_mae": 86.86368677701685
+}
